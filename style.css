@@ -1,0 +1,125 @@
+/* IGNITION ATLAS：公開ページ共通の見た目。外部の読み込みは無し。 */
+:root {
+  color-scheme: dark light;
+  --plate: #232323;
+  --panel: #2c2c2c;
+  --line: #4a4a4a;
+  --text: #f1efe9;
+  --muted: #b9b6ae;
+  --accent: #8cf5dc;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --plate: #f6f5f1;
+    --panel: #ffffff;
+    --line: #c9c6bd;
+    --text: #232323;
+    --muted: #55534e;
+    --accent: #0b6b58;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--plate);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+main, header.site, footer.site {
+  max-width: 40em;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header.site {
+  padding-top: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+header.site .brand {
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  color: var(--text);
+}
+
+header.site nav {
+  margin-top: 6px;
+  font-size: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+main { padding-top: 8px; padding-bottom: 40px; }
+
+h1 { font-size: 1.5em; line-height: 1.4; margin: 1.2em 0 0.4em; }
+h2 {
+  font-size: 1.2em;
+  line-height: 1.5;
+  margin: 2.2em 0 0.5em;
+  padding-top: 0.9em;
+  border-top: 1px solid var(--line);
+}
+h3 { font-size: 1.02em; margin: 1.6em 0 0.3em; }
+
+p { margin: 0.6em 0; }
+ul, ol { margin: 0.4em 0; padding-left: 1.4em; }
+li { margin: 0.35em 0; }
+li > ul { margin: 0.2em 0; }
+
+a { color: var(--accent); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+strong { font-weight: 700; }
+
+.meta { color: var(--muted); font-size: 0.94em; }
+.meta p { margin: 0.15em 0; }
+
+.lead { font-size: 1.05em; }
+
+/* まだ決まっていない所。公開の前に必ず埋める。 */
+.prep { border-left: 4px solid currentColor; padding: 6px 12px; font-size: 0.9em; opacity: 0.85; }
+.todo {
+  border: 1px dashed var(--accent);
+  border-radius: 4px;
+  padding: 0 0.3em;
+  color: var(--accent);
+}
+
+.pages { list-style: none; padding: 0; margin: 1.2em 0; }
+.pages li { margin: 0.6em 0; }
+.pages a {
+  display: block;
+  padding: 14px 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+}
+.pages a span {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.9em;
+}
+
+footer.site {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  padding-bottom: 32px;
+  color: var(--muted);
+  font-size: 0.9em;
+}
+footer.site p { margin: 0.2em 0; }

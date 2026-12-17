@@ -123,3 +123,8 @@ footer.site {
   font-size: 0.9em;
 }
 footer.site p { margin: 0.2em 0; }
+
+/* 更新のお知らせ：版ごとのかたまりと、そのまま貼れる文 */
+.release { margin-top: 1.2em; }
+.release .when { font-size: 0.6em; font-weight: 400; opacity: 0.75; margin-left: 0.6em; }
+.post { white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid currentColor; padding: 12px 14px; font: inherit; font-size: 0.95em; line-height: 1.7; opacity: 0.95; }

@@ -4,6 +4,11 @@
   "note": "releases[0] is the newest. x_post is the text to post as it is.",
   "releases": [
     {
+      "version": "0.1.123",
+      "date": "2026-12-21",
+      "x_post": "IGNITION ATLAS 0.1.123 を配信しました。\n・順位の画面で、どの県でも県の名前が出るようにしました\n・「不具合の報告」の画面を、すっきりさせました\n・はじめの画面に、葦原（ASHIHARA）の説明を足しました\nテスターの方は、Play ストアから更新してください。\n#IGNITIONATLAS"
+    },
+    {
       "version": "0.1.122",
       "date": "2026-12-17",
       "x_post": "IGNITION ATLAS 0.1.122 を配信しました。\n・走り終わった後の画面を、すっきりさせました\n・途中で店に寄った時に、まぎらわしい文が出ないようにしました\n・送り残した走行の記録を、アプリが自分で送り直します\nテスターの方は、Play ストアから更新してください。\n#IGNITIONATLAS"

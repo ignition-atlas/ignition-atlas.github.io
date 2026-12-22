@@ -4,6 +4,11 @@
   "note": "releases[0] is the newest. x_post is the text to post as it is.",
   "releases": [
     {
+      "version": "0.1.125",
+      "date": "2026-12-22",
+      "x_post": "IGNITION ATLAS 0.1.125 を配信しました。\n・新しい見た目「IA」を試せます（ホームの左の札で切りかえ）\n・「IA」のホームは、新しい並べ方です（右に SCHAFT・ランキング・プロフィール）\n・「愛車」の表記を「マシン」に替えました\n・設定の「見た目」を、ホームへ移しました\nテスターの方は、Play ストアから更新してください。\n#IGNITIONATLAS"
+    },
+    {
       "version": "0.1.123",
       "date": "2026-12-21",
       "x_post": "IGNITION ATLAS 0.1.123 を配信しました。\n・順位の画面で、どの県でも県の名前が出るようにしました\n・「不具合の報告」の画面を、すっきりさせました\n・はじめの画面に、葦原（ASHIHARA）の説明を足しました\nテスターの方は、Play ストアから更新してください。\n#IGNITIONATLAS"

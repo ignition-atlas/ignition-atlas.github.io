@@ -4,6 +4,11 @@
   "note": "releases[0] is the newest. x_post is the text to post as it is.",
   "releases": [
     {
+      "version": "0.1.129",
+      "date": "2026-12-25",
+      "x_post": "IGNITION ATLAS 0.1.129 を配信しました。\n・見た目「IA」で、中央の IGNITION が鍵穴になりました（長押しで回ります）\n・見た目「IA」で、陣地を高さで見られます（ホームの左、「高さ」の札で入り切り。お試し）\nテスターの方は、Play ストアから更新してください。\n#IGNITIONATLAS"
+    },
+    {
       "version": "0.1.128",
       "date": "2026-12-23",
       "x_post": "IGNITION ATLAS 0.1.128 を配信しました。\n・見た目「IA」の差し色を、4つの中から試せます（ホームの左、「IA」の下の札を押すたびに替わります）\nテスターの方は、Play ストアから更新してください。\n#IGNITIONATLAS"

@@ -4,6 +4,11 @@
   "note": "releases[0] is the newest. x_post is the text to post as it is.",
   "releases": [
     {
+      "version": "0.1.132",
+      "date": "2026-12-26",
+      "x_post": "IGNITION ATLAS 0.1.132 を配信しました。\n・見た目は IGNITION ATLAS の1つに。主な画面が新しい並べ方に\n・点火機関の部品があなたの記録を映します（点数や順位には使いません）\n・ハーモニクス（お試し。見た目だけで、まだ陣地ではありません）\nPlay ストアから更新してください\n#IGNITIONATLAS"
+    },
+    {
       "version": "0.1.129",
       "date": "2026-12-25",
       "x_post": "IGNITION ATLAS 0.1.129 を配信しました。\n・見た目「IA」で、中央の IGNITION が鍵穴になりました（長押しで回ります）\n・見た目「IA」で、陣地を高さで見られます（ホームの左、「高さ」の札で入り切り。お試し）\nテスターの方は、Play ストアから更新してください。\n#IGNITIONATLAS"

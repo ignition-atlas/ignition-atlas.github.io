@@ -4,6 +4,11 @@
   "note": "releases[0] is the newest. x_post is the text to post as it is.",
   "releases": [
     {
+      "version": "0.1.134",
+      "date": "2026-12-28",
+      "x_post": "IGNITION ATLAS 0.1.134 を配信しました。\n・広く引いた地図の、陣地の読み込みの作りを直しました\n・飛行機や新幹線の後、記録を始め直すようにしました\n・地図の拡大縮小で終了する事への手当てをしました\nPlay ストアから更新してください\n#IGNITIONATLAS"
+    },
+    {
       "version": "0.1.132",
       "date": "2026-12-26",
       "x_post": "IGNITION ATLAS 0.1.132 を配信しました。\n・見た目は IGNITION ATLAS の1つに。主な画面が新しい並べ方に\n・点火機関の部品があなたの記録を映します（点数や順位には使いません）\n・ハーモニクス（お試し。見た目だけで、まだ陣地ではありません）\nPlay ストアから更新してください\n#IGNITIONATLAS"

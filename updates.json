@@ -4,6 +4,11 @@
   "note": "releases[0] is the newest. x_post is the text to post as it is.",
   "releases": [
     {
+      "version": "0.1.139",
+      "date": "2027-01-02",
+      "x_post": "IGNITION ATLAS 0.1.139 を配信しました。\n・起動の動きが新しくなりました。地図が上空から今いる場所へ降ります\n・ホームの真ん中が小さな鍵穴に。長押しで KEY ON\n・鍵の向き：横＝KEY OFF、縦＝KEY ON\nPlay ストアから更新してください\n#IGNITIONATLAS"
+    },
+    {
       "version": "0.1.137",
       "date": "2026-12-29",
       "x_post": "IGNITION ATLAS 0.1.137 を配信しました。\n・龍核を各地に増やしました（見つけるまで地図には出ません）\n・新しい龍核は、500m以内に駐車すると到達です\n・地図に地点検索を付けました（右下の虫めがね）\nPlay ストアから更新してください\n#IGNITIONATLAS"
